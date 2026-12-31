@@ -80,7 +80,7 @@ image-blog:
     docker context use builder
     docker buildx create builder --name release --driver docker-container --use
     docker buildx inspect --bootstrap
-    image="${IMAGE_OVERRIDE_BLOG:-ghcr.io/uniseem/mutiblog}"
+    image="${IMAGE_OVERRIDE_BLOG:-ghcr.io/fengyuchen1314/mutiblog}"
     mkdir -p images
     if [ "${PUSH_IMAGES:-0}" = 1 ]; then
       : "${GHCR_USER:?set a protected registry user}" "${GHCR_TOKEN:?set a protected registry token}"

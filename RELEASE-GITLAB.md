@@ -4,7 +4,7 @@
 
 ## 容器镜像
 
-- ghcr.io/uniseem/mutiblog（linux/amd64,linux/arm64）。可用 IMAGE_OVERRIDE_BLOG 指定有权限的目标。
+- ghcr.io/fengyuchen1314/mutiblog（linux/amd64,linux/arm64）。可用 IMAGE_OVERRIDE_BLOG 指定有权限的目标。
 
 ## 构建条件
 
